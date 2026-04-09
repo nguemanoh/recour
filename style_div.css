@@ -1,0 +1,120 @@
+/* === Style général === */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* === Bandeau du haut === */
+#bandeau {
+    background: linear-gradient(90deg, #0078d7, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* === Menu latéral === */
+#menu {
+    width: 220px;
+    background-color: #ffffff;
+    border-right: 1px solid #ddd;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    padding-top: 100px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+#menu h2 {
+    text-align: center;
+    color: #0078d7;
+}
+
+#menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+#menu ul li {
+    margin: 15px 0;
+}
+
+#menu ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    display: block;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+#menu ul li a:hover {
+    background-color: #0078d7;
+    color: white;
+}
+
+/* === Contenu principal === */
+#contenu {
+    margin-left: 250px;
+    padding: 40px;
+}
+
+#contenu h2 {
+    color: #0078d7;
+    margin-bottom: 40px;
+}
+
+/* === Galerie d’images === */
+.galerie {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.galerie img {
+    width: 220px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.galerie img:hover {
+    transform: scale(1.05);
+}
+
+/* === Pied de page === */
+#piedpage {
+    clear: both;
+    text-align: center;
+    background: #0078d7;
+    color: white;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* === Responsive (téléphone) === */
+@media (max-width: 768px) {
+    #menu {
+        position: relative;
+        width: 100%;
+        padding: 20px;
+        box-shadow: none;
+    }
+
+    #contenu {
+        margin-left: 0;
+        padding: 20px;
+    }
+
+    .galerie img {
+        width: 100%;
+        max-width: 300px;
+    }
+} 
